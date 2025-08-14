@@ -55,6 +55,9 @@ export default {
     integration: "Integración",
     number: "Identificador de número de teléfono",
   },
+  deleteInstance: {
+    message: "Tem certeza que deseja excluir a instância {instanceName}?",
+  },
   contribute: {
     title: "Contribuir",
     via: "Contribuir a través de",
@@ -211,5 +214,9 @@ export default {
       matchLastSeen: "Partido visto por última vez",
       none: "Nadie",
     }
+  }, shareConnection: {
+    title: "Compartir conexión",
+    description: "Comparte la conexión con otros usuarios para que puedan conectarse a tu instancia.",
+    copy: "Copiar enlace",
   }
 }
